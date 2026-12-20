@@ -1,12 +1,13 @@
 {
-  "name": "Claude 3.5 Pro 独享成品号",
+  "name": "ChatGPT Plus 日抛号 ",
   "category": "AI独享号",
-  "enabled": false,
+  "enabled": true,
+  "purchaseUrl": "https://www.16688.com.cn/goods/G68852796",
+  "status": "自动发货",
+  "desc": "Plus 账号｜日抛｜已绑定 📱｜可用 Codex｜账密2FA邮箱URL｜质保 1 小时",
+  "shortLabel": "ChatGPT ",
   "price": 14.8,
   "stock": 96,
-  "status": "演示商品",
-  "desc": "高可用独立号 · 独享直登 · 带原邮箱",
-  "shortLabel": "Claude",
   "specs": [
     {
       "label": "30天独享号",
@@ -18,7 +19,7 @@
     }
   ],
   "sort": 20,
-  "id": "claude-pro",
+  "id": "ChatGPT_Plus",
   "tags": [
     "秒发"
   ],
