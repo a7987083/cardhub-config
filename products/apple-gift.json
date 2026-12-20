@@ -1,17 +1,12 @@
 {
-  "id": "apple-gift",
   "name": "App Store 美区礼品卡",
-  "shortLabel": "Gift Card",
   "category": "礼品卡",
-  "tags": [
-    "秒发",
-    "正规卡"
-  ],
-  "desc": "美区苹果账号充值 · 自动发卡密 · 永不封号",
+  "enabled": false,
   "price": 32,
   "stock": 180,
-  "sold": "5.1k+",
-  "gradient": "from-slate-800 via-slate-700 to-slate-900",
+  "status": "演示商品",
+  "desc": "美区苹果账号充值 · 自动发卡密 · 永不封号",
+  "shortLabel": "Gift Card",
   "specs": [
     {
       "label": "$5 美元",
@@ -22,8 +17,12 @@
       "price": 72
     }
   ],
-  "enabled": true,
-  "status": "演示商品",
-  "image": "",
-  "sort": 50
+  "sort": 50,
+  "id": "apple-gift",
+  "tags": [
+    "秒发",
+    "正规卡"
+  ],
+  "sold": "5.1k+",
+  "gradient": "from-slate-800 via-slate-700 to-slate-900"
 }
