@@ -2,11 +2,12 @@
   "name": "ChatGPT Plus 独享成品号",
   "category": "AI独享号",
   "enabled": true,
-  "price": 9999,
-  "stock": 155,
-  "status": "演示商品",
+  "purchaseUrl": "https://www.16688.com.cn/goods/G62575242",
+  "status": "日抛号",
   "desc": "全天自动发货 · 提供完整邮箱/密码 · 24H质保",
   "shortLabel": "ChatGPT",
+  "price": 9999,
+  "stock": 155,
   "specs": [
     {
       "label": "独享成品号",
@@ -20,6 +21,5 @@
     "独享2FA"
   ],
   "sold": "7.2k+",
-  "gradient": "from-orange-500 via-orange-400 to-amber-500",
-  "purchaseUrl": "https://www.16688.com.cn/goods/G62575242"
+  "gradient": "from-orange-500 via-orange-400 to-amber-500"
 }
