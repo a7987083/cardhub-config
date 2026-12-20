@@ -52,6 +52,7 @@
       "status": "自动发货",
       "desc": "Plus 账号｜日抛｜已绑定 📱｜可用 Codex｜账密2FA邮箱URL｜质保 1 小时",
       "shortLabel": "ChatGPT ",
+      "image": "https://raw.githubusercontent.com/a7987083/cardhub-config/main/images/65cc229ce89490da8f4fc922.png",
       "price": 14.8,
       "stock": 96,
       "specs": [
@@ -69,8 +70,7 @@
         "秒发"
       ],
       "sold": "3.5k+",
-      "gradient": "from-purple-600 via-violet-500 to-indigo-500",
-      "image": ""
+      "gradient": "from-purple-600 via-violet-500 to-indigo-500"
     },
     {
       "name": "ChatGPT Plus 日抛号",
@@ -80,7 +80,7 @@
       "status": "自动发货",
       "desc": "plus成品，codex已绑，20号新开（质保3小时），默认日抛（账密2fa发货）",
       "shortLabel": "ChatGPT",
-      "image": "https://raw.githubusercontent.com/a7987083/cardhub-config/main/images/0b168bcdd6ae2a774bff3f85.png",
+      "image": "https://raw.githubusercontent.com/a7987083/cardhub-config/main/images/65cc229ce89490da8f4fc922.png",
       "price": 6.5,
       "stock": 210,
       "specs": [
