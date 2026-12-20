@@ -1,0 +1,89 @@
+content:
+  - name: store
+    label: 商城管理
+    type: file
+    path: store.json
+    format: json
+    fields:
+      - name: announcement
+        label: 商城公告
+        type: text
+      - name: categories
+        label: 商品分类
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: 分类 ID（与商品分类一致）
+            type: string
+            required: true
+          - name: label
+            label: 显示名称
+            type: string
+            required: true
+      - name: products
+        label: 商品列表
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: 商品 ID（唯一）
+            type: string
+            required: true
+          - name: name
+            label: 商品名称
+            type: string
+            required: true
+          - name: shortLabel
+            label: 封面文字
+            type: string
+            required: true
+          - name: category
+            label: 分类 ID
+            type: string
+            required: true
+          - name: desc
+            label: 商品介绍
+            type: text
+          - name: price
+            label: 展示价格（元）
+            type: number
+            required: true
+          - name: stock
+            label: 展示库存
+            type: number
+            required: true
+          - name: status
+            label: 状态标签
+            type: string
+          - name: image
+            label: 封面图片 HTTPS 地址
+            type: string
+          - name: enabled
+            label: 上架
+            type: boolean
+            default: true
+          - name: specs
+            label: 规格与价格
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: 规格名称
+                type: string
+                required: true
+              - name: price
+                label: 规格价格（元）
+                type: number
+                required: true
+          - name: tags
+            label: 商品标签
+            type: string
+            list: true
+          - name: sold
+            label: 展示销量
+            type: string
+          - name: gradient
+            label: 原有封面样式
+            type: string
+            hidden: true
