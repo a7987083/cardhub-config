@@ -1,16 +1,12 @@
 {
-  "id": "copilot",
   "name": "GitHub Copilot 激活订阅卡",
-  "shortLabel": "Copilot",
   "category": "秒发专区",
-  "tags": [
-    "秒发"
-  ],
-  "desc": "全平台通用 · 即买即激活 · 质保30天",
+  "enabled": false,
   "price": 6.5,
   "stock": 210,
-  "sold": "1.8k+",
-  "gradient": "from-blue-600 via-blue-500 to-cyan-500",
+  "status": "演示商品",
+  "desc": "全平台通用 · 即买即激活 · 质保30天",
+  "shortLabel": "Copilot",
   "specs": [
     {
       "label": "个人月卡",
@@ -21,8 +17,11 @@
       "price": 65
     }
   ],
-  "enabled": true,
-  "status": "演示商品",
-  "image": "",
-  "sort": 30
+  "sort": 30,
+  "id": "copilot",
+  "tags": [
+    "秒发"
+  ],
+  "sold": "1.8k+",
+  "gradient": "from-blue-600 via-blue-500 to-cyan-500"
 }
