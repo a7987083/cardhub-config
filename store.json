@@ -27,6 +27,7 @@
       "status": "自动发货",
       "desc": " 提供完整邮箱/密码 · 下单一小时\nPLUS账号 （未绑定手机号，提供账号----密码----2fa----邮箱API",
       "shortLabel": "ChatGPT",
+      "image": "https://raw.githubusercontent.com/a7987083/cardhub-config/main/images/65cc229ce89490da8f4fc922.png",
       "price": 9999,
       "stock": 155,
       "specs": [
@@ -41,8 +42,7 @@
         "独享2FA"
       ],
       "sold": "7.2k+",
-      "gradient": "from-orange-500 via-orange-400 to-amber-500",
-      "image": ""
+      "gradient": "from-orange-500 via-orange-400 to-amber-500"
     },
     {
       "name": "ChatGPT Plus 日抛号 ",
