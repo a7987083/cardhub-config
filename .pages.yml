@@ -17,8 +17,8 @@ content:
     filename: "{fields.id}.json"
     view:
       primary: name
-      fields: [name, category, price, stock, enabled, sort]
-      sort: [sort, name, price, stock]
+      fields: [name, category, enabled, sort]
+      sort: [sort, name]
       search: [name, category, id]
       default:
         sort: sort
@@ -34,8 +34,11 @@ content:
           value: "{fields.id}"
           label: "{fields.label}"
       - {name: enabled, label: 上架, type: boolean, default: true}
-      - {name: price, label: 展示价格（元）, type: number, required: true}
-      - {name: stock, label: 展示库存, type: number, required: true, default: 0}
+      - name: purchaseUrl
+        label: 商品购买链接
+        type: string
+        required: false
+        description: 填写完整 HTTPS 商品链接；未填写时不展示购买入口。
       - {name: status, label: 状态标签, type: string}
       - {name: desc, label: 商品介绍, type: text}
       - {name: shortLabel, label: 封面文字, type: string}
@@ -45,14 +48,15 @@ content:
         description: "建议 1060 × 500 px（比例 2.12:1），高清 2120 × 1000 px；支持 WebP、PNG、JPG/JPEG，推荐 WebP 且 200 KB 以内，单张最大 2 MB。图片等比例填充，超出部分裁剪。可留空使用文字封面。"
         options:
           media: product_images
+      - {name: price, type: number, hidden: true}
+      - {name: stock, type: number, hidden: true}
       - name: specs
-        label: 规格与价格
         type: object
         list: true
-        required: true
+        hidden: true
         fields:
-          - {name: label, label: 规格名称, type: string, required: true}
-          - {name: price, label: 规格价格（元）, type: number, required: true}
+          - {name: label, type: string}
+          - {name: price, type: number}
       - {name: sort, label: 排序（越小越靠前）, type: number, default: 100}
       - name: id
         label: 商品 ID
