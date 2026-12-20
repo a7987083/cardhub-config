@@ -1,16 +1,12 @@
 {
-  "id": "claude-pro",
   "name": "Claude 3.5 Pro 独享成品号",
-  "shortLabel": "Claude",
   "category": "AI独享号",
-  "tags": [
-    "秒发"
-  ],
-  "desc": "高可用独立号 · 独享直登 · 带原邮箱",
+  "enabled": false,
   "price": 14.8,
   "stock": 96,
-  "sold": "3.5k+",
-  "gradient": "from-purple-600 via-violet-500 to-indigo-500",
+  "status": "演示商品",
+  "desc": "高可用独立号 · 独享直登 · 带原邮箱",
+  "shortLabel": "Claude",
   "specs": [
     {
       "label": "30天独享号",
@@ -21,8 +17,11 @@
       "price": 5.9
     }
   ],
-  "enabled": true,
-  "status": "演示商品",
-  "image": "",
-  "sort": 20
+  "sort": 20,
+  "id": "claude-pro",
+  "tags": [
+    "秒发"
+  ],
+  "sold": "3.5k+",
+  "gradient": "from-purple-600 via-violet-500 to-indigo-500"
 }
