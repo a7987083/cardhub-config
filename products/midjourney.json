@@ -1,16 +1,12 @@
 {
-  "id": "midjourney",
   "name": "Midjourney 绘画共享月卡",
-  "shortLabel": "Midjourney",
   "category": "合租/拼车",
-  "tags": [
-    "秒发"
-  ],
-  "desc": "支持 V6.1 模型 · 快速通道出图不排队",
+  "enabled": false,
   "price": 12,
   "stock": 84,
-  "sold": "1.2k+",
-  "gradient": "from-rose-500 via-pink-500 to-fuchsia-500",
+  "status": "演示商品",
+  "desc": "支持 V6.1 模型 · 快速通道出图不排队",
+  "shortLabel": "Midjourney",
   "specs": [
     {
       "label": "标准拼车位",
@@ -21,8 +17,11 @@
       "price": 28
     }
   ],
-  "enabled": true,
-  "status": "演示商品",
-  "image": "",
-  "sort": 40
+  "sort": 40,
+  "id": "midjourney",
+  "tags": [
+    "秒发"
+  ],
+  "sold": "1.2k+",
+  "gradient": "from-rose-500 via-pink-500 to-fuchsia-500"
 }
