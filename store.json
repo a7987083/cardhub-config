@@ -1,0 +1,164 @@
+{
+  "announcement": "当前为页面演示，商品数据以实际配置为准",
+  "categories": [
+    {
+      "id": "AI独享号",
+      "label": "AI账号"
+    },
+    {
+      "id": "合租/拼车",
+      "label": "合租/拼车"
+    },
+    {
+      "id": "秒发专区",
+      "label": "秒发专区"
+    },
+    {
+      "id": "礼品卡",
+      "label": "礼品卡"
+    }
+  ],
+  "products": [
+    {
+      "id": "gpt-plus",
+      "name": "ChatGPT Plus 独享成品号",
+      "shortLabel": "ChatGPT",
+      "category": "AI独享号",
+      "tags": [
+        "秒发",
+        "独享2FA"
+      ],
+      "desc": "全天自动发货 · 提供完整邮箱/密码 · 24H质保",
+      "price": 7.3,
+      "stock": 155,
+      "sold": "7.2k+",
+      "gradient": "from-orange-500 via-orange-400 to-amber-500",
+      "specs": [
+        {
+          "label": "独享成品号",
+          "price": 7.3
+        },
+        {
+          "label": "带原邮Plus号",
+          "price": 12.8
+        },
+        {
+          "label": "月卡代充",
+          "price": 138
+        }
+      ],
+      "enabled": true,
+      "status": "演示商品",
+      "image": ""
+    },
+    {
+      "id": "claude-pro",
+      "name": "Claude 3.5 Pro 独享成品号",
+      "shortLabel": "Claude",
+      "category": "AI独享号",
+      "tags": [
+        "秒发"
+      ],
+      "desc": "高可用独立号 · 独享直登 · 带原邮箱",
+      "price": 14.8,
+      "stock": 96,
+      "sold": "3.5k+",
+      "gradient": "from-purple-600 via-violet-500 to-indigo-500",
+      "specs": [
+        {
+          "label": "30天独享号",
+          "price": 14.8
+        },
+        {
+          "label": "拼车合租位",
+          "price": 5.9
+        }
+      ],
+      "enabled": true,
+      "status": "演示商品",
+      "image": ""
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot 激活订阅卡",
+      "shortLabel": "Copilot",
+      "category": "秒发专区",
+      "tags": [
+        "秒发"
+      ],
+      "desc": "全平台通用 · 即买即激活 · 质保30天",
+      "price": 6.5,
+      "stock": 210,
+      "sold": "1.8k+",
+      "gradient": "from-blue-600 via-blue-500 to-cyan-500",
+      "specs": [
+        {
+          "label": "个人月卡",
+          "price": 6.5
+        },
+        {
+          "label": "年度订阅卡",
+          "price": 65
+        }
+      ],
+      "enabled": true,
+      "status": "演示商品",
+      "image": ""
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney 绘画共享月卡",
+      "shortLabel": "Midjourney",
+      "category": "合租/拼车",
+      "tags": [
+        "秒发"
+      ],
+      "desc": "支持 V6.1 模型 · 快速通道出图不排队",
+      "price": 12,
+      "stock": 84,
+      "sold": "1.2k+",
+      "gradient": "from-rose-500 via-pink-500 to-fuchsia-500",
+      "specs": [
+        {
+          "label": "标准拼车位",
+          "price": 12
+        },
+        {
+          "label": "独享子频道",
+          "price": 28
+        }
+      ],
+      "enabled": true,
+      "status": "演示商品",
+      "image": ""
+    },
+    {
+      "id": "apple-gift",
+      "name": "App Store 美区礼品卡",
+      "shortLabel": "Gift Card",
+      "category": "礼品卡",
+      "tags": [
+        "秒发",
+        "正规卡"
+      ],
+      "desc": "美区苹果账号充值 · 自动发卡密 · 永不封号",
+      "price": 32,
+      "stock": 180,
+      "sold": "5.1k+",
+      "gradient": "from-slate-800 via-slate-700 to-slate-900",
+      "specs": [
+        {
+          "label": "$5 美元",
+          "price": 36.5
+        },
+        {
+          "label": "$10 美元",
+          "price": 72
+        }
+      ],
+      "enabled": true,
+      "status": "演示商品",
+      "image": ""
+    }
+  ]
+}
