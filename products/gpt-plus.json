@@ -1,10 +1,10 @@
 {
-  "name": "ChatGPT Plus 独享成品号",
+  "name": "ChatGPT Plus 日抛号",
   "category": "AI独享号",
   "enabled": true,
   "purchaseUrl": "https://www.16688.com.cn/goods/G62575242",
-  "status": "日抛号",
-  "desc": "全天自动发货 · 提供完整邮箱/密码 · 24H质保",
+  "status": "自动发货",
+  "desc": " 提供完整邮箱/密码 · 下单一小时\nPLUS账号 （未绑定手机号，提供账号----密码----2fa----邮箱API",
   "shortLabel": "ChatGPT",
   "price": 9999,
   "stock": 155,
